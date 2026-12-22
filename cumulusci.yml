@@ -20,7 +20,7 @@ flows:
     release_2gp_beta:
         steps:
             90:
-                task: source_flowtoolkit:github_copy_subtree
+                task: github_copy_subtree
                 options:
                     tag_name: "latest_beta"
                     repo_url: "https://github.com/common-unite/Date_Time_Sync_Public"
@@ -28,7 +28,7 @@ flows:
     release_2gp_production:
         steps:
             90:
-                task: source_flowtoolkit:github_copy_subtree
+                task: github_copy_subtree
                 options:
                     tag_name: "latest"
                     repo_url: "https://github.com/common-unite/Date_Time_Sync_Public"
