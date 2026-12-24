@@ -12,6 +12,7 @@
       "enableNewProfileUI": true
     },
     "securitySettings": {
+      "enableGraphQLApiForGuestUsers": false,
       "enableAdminLoginAsAnyUser": true,
       "sessionSettings": {
         "forceRelogin": false
@@ -19,9 +20,6 @@
     },
     "languageSettings": {
       "enableTranslationWorkbench": true
-    },
-    "experienceBundleSettings": {
-      "enableExperienceBundleMetadata": true
     }
   }
 }
